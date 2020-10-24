@@ -1,0 +1,1 @@
+[How to launch the robot server ?](https://github.com/clubrobot/team-2021/wiki/How-to-launch-the-robot-server-%3F)
